@@ -1,4 +1,10 @@
-# 📊 FitSmart Data Science Dashboard
+# 📊 Fit-Smart Data Science Dashboard (Streamlit)
+
+[![Main Repo](https://img.shields.io/badge/Repositori%20Utama-Fit--Smart-1D4ED8?logo=github)](https://github.com/dawooodd/Fit-Smart)
+[![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![ARIMA](https://img.shields.io/badge/Forecasting-30%20Hari%20ARIMA-0F766E)](#fitur-utama)
+
+> 💡 **Ringkasan Mudah:** Dashboard analitik nutrisi dan kebugaran dari proyek [**Fit-Smart**](https://github.com/dawooodd/Fit-Smart) — menghitung kebutuhan kalori harian (BMI, BMR, TDEE), memetakan **288 menu superfood** dari **1.346 makanan Indonesia**, serta meramalkan perkembangan berat badan **30 hari ke depan** menggunakan ARIMA.
 
 Folder ini berisi kode sumber untuk **Aplikasi Dashboard Interaktif Data Science** dari proyek FitSmart. Dashboard ini dibangun menggunakan **Streamlit** dan berfungsi sebagai representasi visual dari tahap *Exploratory Data Analysis* (EDA), *Feature Engineering*, dan *Machine Learning Modeling* (Time-Series Forecasting).
 
@@ -20,7 +26,7 @@ Dashboard ini dirancang dengan prinsip **Data Storytelling**, di mana setiap vis
 
 ---
 
-## � Akses Dashboard Streamlit
+## 🚀 Akses Dashboard Streamlit
 
 1. Masuk ke folder `streamlit/`:
 
@@ -42,7 +48,7 @@ Dashboard ini dirancang dengan prinsip **Data Storytelling**, di mana setiap vis
 
 ---
 
-## �📂 Struktur Folder
+## 📂 Struktur Folder
 
 ```text
 streamlit/
